@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "bitly": "^7.1.2",
+    "csv-writer": "^1.6.0",
+    "fs": "^0.0.1-security"
+  }
+}
